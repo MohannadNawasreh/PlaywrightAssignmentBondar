@@ -1,15 +1,30 @@
 {
   "name": "playwright-homework",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
+  "description": "A ready-to-use Playwright framework template for completing the practice assignments of the\r [**Playwright UI Testing Mastery**](https://bondaracademy.com/programs/playwright-ui-testing-mastery)\r program by Bondar Academy.",
   "keywords": [],
-  "author": "",
+  "homepage": "https://github.com/MohannadNawasreh/PlaywrightAssignmentBondar#readme",
+  "bugs": {
+    "url": "https://github.com/MohannadNawasreh/PlaywrightAssignmentBondar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohannadNawasreh/PlaywrightAssignmentBondar.git"
+  },
   "license": "ISC",
+  "author": "mohannad nawasreh",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
   "devDependencies": {
-    "@playwright/test": "^1.62.0",
+    "@playwright/test": "^1.62.1",
     "@types/node": "^26.1.2",
     "dotenv": "^17.4.2"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
   }
 }
