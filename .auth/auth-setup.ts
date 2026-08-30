@@ -1,7 +1,8 @@
 import { chromium, type FullConfig } from '@playwright/test';
 
 const fs = require('fs').promises;
-const filePath = '.auth/user.json';
+const path = require('path');
+const filePath = path.join(__dirname, 'user.json');
 
 async function browserAuthorize(config: FullConfig){
     const { baseURL, storageState } = config.projects[0].use;
@@ -14,6 +15,7 @@ async function browserAuthorize(config: FullConfig){
         if (err.code === 'ENOENT') {
             console.log('User auth file does not exist, creating new file');
             user = { cookies: [], origins: [] };
+            await fs.mkdir(path.dirname(filePath), { recursive: true });
             await fs.writeFile(filePath, JSON.stringify(user, null, 2));
         } else {
             console.error('Error processing user.json file:', err);
