@@ -1,6 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
+import path from 'path';
 
-require('dotenv').config();
+require('dotenv').config({ path: path.join(__dirname, '.env') });
 
 export default defineConfig({
   fullyParallel: false,
